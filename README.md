@@ -42,20 +42,23 @@ The site is bilingual (Bulgarian and English); the code and this documentation a
 
 ## 🖼️ Preview
 
-| Sunny Beach today | Sunny Beach, 100 years later |
-| --- | --- |
-| ![Sunny Beach, real photograph](public/hero/sunny-beach-real-hero.webp) | ![Sunny Beach in the future, AI interpretation](public/hero/sunny-beach-ai-future-hero-v2.webp) |
-| **Real** — a phone photograph | **AI** — the same view, a century later |
+### Sunny Beach · Today and 100 years later
+
+![Sunny Beach at dusk, with today’s coastline on the left and an AI interpretation a century later on the right](docs/previews/sunny-beach.webp)
+
+[Sunny Beach today · phone photograph](public/hero/sunny-beach-real-hero.webp) · [Sunny Beach, 100 years later · AI interpretation](public/hero/sunny-beach-ai-future-hero-v2.webp)
 
 ### ↔️ Same Place, Another Time
 
-| Sofia — Largo, today | Sofia — Largo, ~2200 |
-| --- | --- |
-| ![Largo Square in Sofia, real photograph](public/worlds/sofia-real.webp) | ![Largo Square reimagined in 2200](public/worlds/sofia-ai.webp) |
+![Sofia’s Largo today on the left and reimagined around 2200 on the right](docs/previews/sofia-largo.webp)
 
-| Istanbul — Constantinople, ~1450 | Paris — World’s Fair, 1900 |
-| --- | --- |
-| ![Constantinople around 1450, AI interpretation](public/worlds/istanbul-ai.webp) | ![Paris during the 1900 World’s Fair, AI interpretation](public/worlds/paris-ai.webp) |
+[Sofia · Largo today](public/worlds/sofia-real.webp) · [Sofia · Largo around 2200](public/worlds/sofia-ai.webp)
+
+### Istanbul and Paris · AI interpretations
+
+![Constantinople around 1450 on the left and Paris during the 1900 World’s Fair on the right](docs/previews/istanbul-paris.webp)
+
+[Istanbul · Constantinople around 1450](public/worlds/istanbul-ai.webp) · [Paris · World’s Fair, 1900](public/worlds/paris-ai.webp)
 
 ---
 
